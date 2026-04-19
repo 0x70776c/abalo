@@ -1,0 +1,11 @@
+Tabelle ab_user:
+php artisan make:migration create_ab_user_table
+
+Tabelle ab_article:
+php artisan make:migration create_ab_article_table
+
+Tabelle ab_articlecategory:
+php artisan make:migration create_ab_articlecategory_table
+
+Tabelle ab_article_has_articlecategory:
+php artisan make:migration create_ab_article_has_articlecategory_table
