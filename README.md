@@ -1,4 +1,4 @@
-# Abalo – E-Commerce Platform
+# Abalo – Platform
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
@@ -23,7 +23,7 @@ Dieses Repository enthält den Quellcode für **Abalo**, eine prototypische E-Co
 
 ## <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/rocket.svg" width="24" height="24" align="top"> Praktikums-Fortschritt (Meilensteine)
 
-Im Laufe des Semesters wurde das Projekt iterativ in fünf Praktika ausgebaut:
+Im Laufe des 4.Semesters wurde das Projekt iterativ in fünf Praktika ausgebaut:
 
 | Praktikum | Fokus | Kern-Implementierungen |
 | :--- | :--- | :--- |
@@ -52,7 +52,7 @@ Folgende Schritte sind notwendig, um das Projekt lokal auf macOS oder Linux ausz
 
 **1. Repository klonen & Abhängigkeiten installieren**
 ```bash
-git clone <dein-repo-link>
+git clone https://github.com/0x70776c/abalo.git
 cd dbwt2-abalo
 composer install
 npm install
@@ -88,4 +88,4 @@ php artisan reverb:start --port=8080
 ---
 
 ## <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/user.svg" width="24" height="24" align="top"> Autor
-Entwickelt von **[0xLambda]** *Informatik, FH Aachen*
+Entwickelt von **[0xLambda]** *Informatik, FH Aachen* , Readme by Gemini Pro 3.1
