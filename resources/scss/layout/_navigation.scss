@@ -1,0 +1,93 @@
+.site-nav {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    border-bottom: 1px solid var(--glass-border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 1rem 2rem;
+    
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 100%;
+        width: 100%;
+        margin: 0;
+    }
+
+    &__logo {
+        font-size: 1.5rem;
+        font-weight: 800;
+        color: var(--primary-color);
+        text-decoration: none;
+    }
+
+    &__menu {
+        display: flex;
+        list-style: none;
+        gap: 1.5rem;
+        align-items: center;
+        
+        @media (max-width: 768px) {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            flex-direction: column;
+            background: var(--glass-bg);
+            backdrop-filter: blur(var(--glass-blur));
+            border-bottom: 1px solid var(--glass-border);
+            padding: 1.5rem 0;
+            gap: 1rem;
+            
+            &--open {
+                display: flex;
+            }
+        }
+    }
+
+    &__mobile-toggle {
+        display: none;
+        
+        @media (max-width: 768px) {
+            display: flex;
+            margin-left: auto;
+        }
+    }
+
+    &__item {
+        position: relative;
+    }
+
+    &__link {
+        color: var(--text-color);
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1rem;
+        padding: 0.5rem 0;
+        position: relative;
+        transition: color 0.3s ease;
+        cursor: pointer;
+
+        &::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary-color);
+            transition: width 0.3s ease;
+        }
+
+        &:hover::after {
+            width: 100%;
+        }
+
+        &:hover {
+            color: var(--primary-color);
+        }
+    }
+}

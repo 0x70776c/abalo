@@ -1,58 +1,91 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Abalo – E-Commerce Platform
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![PrimeVue](https://img.shields.io/badge/PrimeVue-06b6d4?style=for-the-badge&logo=vuedotjs&logoColor=white)
 
-## About Laravel
+<br>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+![Abalo Preview](media/preview.gif)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/map-pin.svg" width="24" height="24" align="top"> Projektübersicht
+Dieses Repository enthält den Quellcode für **Abalo**, eine prototypische E-Commerce-Plattform, die im Rahmen des Moduls **Datenbanken und Webtechnologien 2** an der FH Aachen entwickelt wurde. Das Projekt demonstriert den Aufbau einer modernen Webanwendung, von der initialen Datenbankstruktur bis hin zu reaktiven Frontend-Komponenten und Echtzeit-Kommunikation.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/wrench.svg" width="24" height="24" align="top"> Tech Stack
+- **Backend:** Laravel, PHP, PostgreSQL
+- **Frontend:** Vue.js 3, PrimeVue, Blade Templates, SCSS (Custom Glassmorphism UI)
+- **Echtzeit-Kommunikation:** WebSockets (Laravel Reverb, Pusher)
+- **Architektur & Tools:** RESTful API, Axios, Vite, MVC-Pattern
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/rocket.svg" width="24" height="24" align="top"> Praktikums-Fortschritt (Meilensteine)
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Im Laufe des Semesters wurde das Projekt iterativ in fünf Praktika ausgebaut:
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+| Praktikum | Fokus | Kern-Implementierungen |
+| :--- | :--- | :--- |
+| **Praktikum 1** | **Basics & UI** | Erstellung von statischen Layouts mit HTML & CSS, Mockups der Artikelansicht. |
+| **Praktikum 2** | **Backend MVC** | Setup Laravel, Routing, Controller, Query Builder & erste dynamische Blade-Templates. |
+| **Praktikum 3** | **REST API & DOM** | Bereitstellung von API-Endpunkten, asynchrone Datenabfrage (AJAX/Fetch) und Vanilla JS Manipulation. |
+| **Praktikum 4** | **Vue.js & Reaktivität** | Migration des Frontends zu Vue.js, Single File Components, State-Management (`ref`) & Axios. |
+| **Praktikum 5** | **Echtzeit-Systeme** | Integration von WebSockets (Pub/Sub) via Laravel Reverb für Live-Benachrichtigungen & Polling. |
 
-## Agentic Development
+---
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/sparkles.svg" width="24" height="24" align="top"> Post-Milestone Updates (AI-Assisted)
+Nach der offiziellen Abgabe des letzten Praktikums wurde das Projekt mithilfe von **Antigravity Gemini Pro 3.1** eigenständig erweitert und massiv verfeinert:
 
+* **UI/UX Refresh & Responsiveness:** Umfassende Modernisierung der Benutzeroberfläche (Glassmorphism-Effekte, Dark/Light Mode Toggle, responsive Mobile-Navigation mit Lucide Icons).
+* **Vollständiges Auth-System:** Erfolgreiche Implementierung von Registrierung und Login inklusive sicherem Passwort-Hashing (bcrypt + Salt).
+* **Kassen-System (Checkout):** Entwicklung einer dynamischen `/checkout`-Seite mit Warenkorb-Summenberechnung (API-gestützt) und einem stylischen Payment-Modal.
+* **Admin Dashboard & Live-Events:** Geschützter Bereich für Administratoren (`admin`) inklusive eines Buttons, der über WebSockets ein globales "Wartungsmodus"-Banner bei allen aktiven Usern in Echtzeit einblendet.
+* **Database Seeding:** Automatisierte Erstellung von Test-Benutzern und Dummy-Artikeln für ein reibungsloses lokales Setup.
+
+---
+
+## <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/settings.svg" width="24" height="24" align="top"> Lokales Setup (Entwicklungsumgebung)
+
+Folgende Schritte sind notwendig, um das Projekt lokal auf macOS oder Linux auszuführen:
+
+**1. Repository klonen & Abhängigkeiten installieren**
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone <dein-repo-link>
+cd dbwt2-abalo
+composer install
+npm install
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+**2. Umgebungsvariablen konfigurieren**
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+*(Wichtig: Die Datenbank-Verbindung für PostgreSQL sowie die `VITE_REVERB_`-Ports in der `.env` entsprechend der lokalen Umgebung anpassen).*
 
-## Contributing
+**3. Datenbank & Testdaten migrieren**
+Mit diesem Befehl wird die Datenbank frisch aufgesetzt und direkt mit unserem Test-Admin (`admin` / `admin`) sowie einigen Dummy-Artikeln befüllt:
+```bash
+php artisan migrate:fresh --seed
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+**4. Server & Dienste starten**
+Für die vollständige Funktionalität (inklusive WebSockets) müssen drei Terminal-Instanzen parallel laufen:
 
-## Code of Conduct
+```bash
+# Terminal 1: Laravel Backend
+php artisan serve
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+# Terminal 2: Vite Frontend Build
+npm run dev
 
-## Security Vulnerabilities
+# Terminal 3: WebSocket Server (Reverb)
+php artisan reverb:start --port=8080
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/user.svg" width="24" height="24" align="top"> Autor
+Entwickelt von **[0xLambda]** *Informatik, FH Aachen*

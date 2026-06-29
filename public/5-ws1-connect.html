@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><title>WS 1: Connect</title></head>
+<body>
+<h1>WebSocket 1: Connect</h1>
+<p>F12 um "Connected" zu sehen.</p>
+
+<script src="https://js.pusher.com/8.2.0/pusher.min.js"></script>
+<script>
+    const pusher = new Pusher('h2qxqpw72xeksjk3hzsv', {
+        wsHost: '127.0.0.1',
+        cluster: 'mt1',
+        wsPort: 8080,
+        forceTLS: false,
+        disableStats: true,
+        enabledTransports: ['ws', 'wss'],
+    });
+
+    // http://localhost:8000/5-ws1-connect.html
+    pusher.connection.bind('connected', function() {
+        console.log("Connected");
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head><title>WS 3: Selected Message</title></head>
+<body>
+<h1>WebSocket 3: Selected Message (ID Filter)</h1>
+<p>Konstante ID ist "42". Öffne Konsole (F12).</p>
+
+<input type="text" id="msgInput" placeholder="Nachricht...">
+<input type="number" id="idInput" placeholder="ID (z.B. 42)">
+<button onclick="sendMessage()">Mit ID senden</button>
+
+<script src="https://js.pusher.com/8.2.0/pusher.min.js"></script>
+<script>
+    const MY_CONST_ID = "42";
+
+    const pusher = new Pusher('h2qxqpw72xeksjk3hzsv', {
+        wsHost: '127.0.0.1',cluster: 'mt1', wsPort: 8080, forceTLS: false, disableStats: true, enabledTransports: ['ws', 'wss']
+    });
+
+    const channel = pusher.subscribe('abalo-channel');
+    channel.bind('App\\Events\\TestMessage', function(data) {
+        if (String(data.id) === MY_CONST_ID) {
+            console.log("Erfolgreich gefiltert - Message received: " + data.msg);
+        } else {
+            console.log("Ignoriert (Falsche ID): " + data.id);
+        }
+    });
+
+    function sendMessage() {
+        const text = document.getElementById('msgInput').value;
+        const msgId = document.getElementById('idInput').value;
+        fetch('/api/send-ws-message', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ msg: text, id: msgId })
+        });
+    }
+</script>
+</body>
+</html>

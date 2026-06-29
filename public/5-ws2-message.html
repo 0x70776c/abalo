@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head><title>WS 2: Message</title></head>
+<body>
+<h1>WebSocket 2: Message</h1>
+<input type="text" id="msgInput" placeholder=" Nachricht...">
+<button onclick="sendMessage()">Nachricht senden</button>
+
+<script src="https://js.pusher.com/8.2.0/pusher.min.js"></script>
+<script>
+    const pusher = new Pusher('h2qxqpw72xeksjk3hzsv', {
+        wsHost: '127.0.0.1',cluster: 'mt1', wsPort: 8080, forceTLS: false, disableStats: true, enabledTransports: ['ws', 'wss']
+    });
+
+    const channel = pusher.subscribe('abalo-channel');
+    channel.bind('App\\Events\\TestMessage', function(data) { //wenn einrrift loggt
+        console.log("Message received: " + data.msg);
+    });
+
+    function sendMessage() {
+        const text = document.getElementById('msgInput').value;
+        fetch('/api/send-ws-message', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ msg: text })
+        });
+    }
+</script>
+</body>
+</html>

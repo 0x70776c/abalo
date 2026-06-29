@@ -1,0 +1,44 @@
+:root {
+    // Light Theme Variables
+    --bg-color: #ffffff;
+    --text-color: #111111;
+    --primary-color: #000000;
+    --primary-text: #ffffff;
+    --primary-hover: #333333;
+    --secondary-color: #666666;
+    --accent-color: #999999;
+    
+    // Glassmorphism Light
+    --glass-bg: rgba(255, 255, 255, 0.8);
+    --glass-border: rgba(0, 0, 0, 0.1);
+    --glass-blur: 12px;
+
+    // UI elements
+    --border-radius: 8px;
+    --transition-speed: 0.3s;
+    --font-family: 'Inter', system-ui, sans-serif;
+    
+    // Forms
+    --input-bg: #f9f9f9;
+    --input-border: #e0e0e0;
+    --input-text: #111111;
+}
+
+html.dark {
+    // Dark Theme Variables
+    --bg-color: #111111;
+    --text-color: #ffffff;
+    --primary-color: #ffffff;
+    --primary-text: #000000;
+    --primary-hover: #cccccc;
+    --secondary-color: #999999;
+    
+    // Glassmorphism Dark
+    --glass-bg: rgba(20, 20, 20, 0.8);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    
+    // Forms
+    --input-bg: #222222;
+    --input-border: #444444;
+    --input-text: #ffffff;
+}

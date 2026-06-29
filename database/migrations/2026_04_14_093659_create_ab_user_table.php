@@ -18,8 +18,6 @@ return new class extends Migration
             $table->string('ab_mail', 200)->unique();
             // NOT NULL ist standart sonst -> nullable();
 
-
-
         });
     }
 

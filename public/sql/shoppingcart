@@ -1,0 +1,13 @@
+CREATE TABLE ab_shoppingcart (
+    id BIGSERIAL PRIMARY KEY,
+    ab_creator_id BIGINT NOT NULL,
+    ab_createdate TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE ab_shoppingcart_item (
+    id BIGSERIAL PRIMARY KEY,
+    ab_shoppingcart_id BIGINT NOT NULL,
+    ab_article_id BIGINT NOT NULL,
+    ab_createdate TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (ab_shoppingcart_id) REFERENCES ab_shoppingcart(id) ON DELETE CASCADE
+);

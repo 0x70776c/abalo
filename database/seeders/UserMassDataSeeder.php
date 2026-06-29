@@ -36,6 +36,6 @@ class UserMassDataSeeder extends Seeder
             }
         }
 
-        $this->command->info('Fertig! 10.000 User sind in der DB.');
+        $this->command->info('Fertig 10.000 User sind in der DB.');
     }
 }

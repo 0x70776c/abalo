@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head><title>WS 4: Vue</title></head>
+<body>
+<div id="app">
+    <h1>WebSocket 4: Vue.js</h1>
+    <p>Letzte Live-Nachricht:</p>
+    <h2 style="color: #007bff;">{{ liveMessage }}</h2>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="https://js.pusher.com/8.2.0/pusher.min.js"></script>
+<script>
+    const { createApp, ref, onMounted } = Vue;
+
+    createApp({
+        setup() {
+            const liveMessage = ref('Warte auf Nahchichten...');
+
+            onMounted(() => {
+                const pusher = new Pusher('h2qxqpw72xeksjk3hzsv', {
+                    wsHost: '127.0.0.1', cluster: 'mt1',wsPort: 8080, forceTLS: false, disableStats: true, enabledTransports: ['ws', 'wss']
+                });
+
+                const channel = pusher.subscribe('abalo-channel');
+                channel.bind('App\\Events\\TestMessage', function(data) {
+                    console.log("EVENT log:", data);
+                    liveMessage.value = data.msg;
+                });
+            });
+
+            return { liveMessage };
+        }
+    }).mount('#app');
+</script>
+</body>
+</html>

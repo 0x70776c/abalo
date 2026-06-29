@@ -25,7 +25,7 @@ return new class extends Migration
     /**
      * Reverse the migrations.
      */
-    public function down(): void
+    public function down(): voidd
     {
         Schema::dropIfExists('ab_article');
     }

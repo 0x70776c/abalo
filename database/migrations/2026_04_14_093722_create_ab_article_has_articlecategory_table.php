@@ -19,7 +19,7 @@ return new class extends Migration
             $table->foreign('ab_article_id')->references('id')->on('ab_article');
 
             // UNIQUE Constraint über die Kombination beider Spalten
-            $table->unique(['ab_articlecategory_id', 'ab_article_id']);
+            $table->unique(['ab_articlecategory_id', 'ab_article_id']);//Artikel darf nicht zweimal in die exakt gleiche Kategorie sein
 
         });
     }

@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+@import 'base/variables';
+@import 'base/reset';
+@import 'layout/navigation';
+@import 'components/button';
+@import 'components/form';
+@import 'components/card';
+
+// PrimeVue Toast Overrides for Clean Look
+.p-toast {
+    .p-toast-message {
+        background-color: var(--bg-color) !important;
+        color: var(--text-color) !important;
+        border: 1px solid var(--primary-color) !important;
+        border-radius: var(--border-radius) !important;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    }
+    
+    .p-toast-icon-close {
+        color: var(--text-color) !important;
+    }
+
+    .p-toast-detail, .p-toast-summary {
+        color: var(--text-color) !important;
+    }
+
+    .p-toast-message-success { border-color: #28a745 !important; }
+    .p-toast-message-error { border-color: #dc3545 !important; }
+    .p-toast-message-info { border-color: var(--primary-color) !important; }
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-family);
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+h1, h2, h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
