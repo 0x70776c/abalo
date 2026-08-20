@@ -88,4 +88,4 @@ php artisan reverb:start --port=8080
 ---
 
 ## <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/user.svg" width="24" height="24" align="top"> Autor
-Entwickelt von **[0xLambda]** *Informatik, FH Aachen* , Readme by Gemini Pro 3.1
+Entwickelt von **[0xLambda]** *Informatik, FH Aachen* , Readme by Gemini Pro 3.1(Additional features implemented independently after the university assignment.)
